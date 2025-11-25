@@ -8,6 +8,16 @@ rgs = {
     project     = "infra"
     }  
     }
+rg2 = {
+    name = "rg_ankit2"
+    location = "centralus"
+    managed_by = "ankit"
+    tags       = {
+    environment = "dev"
+    project     = "infra"
+    }  
+    }
+
 }
 
 vnets = {
